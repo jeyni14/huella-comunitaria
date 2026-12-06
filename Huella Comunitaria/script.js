@@ -97,9 +97,9 @@ window.cargarConvocatorias = async function () {
 
       const botonesMaestro = esMaestro ? `
         <div style="display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap;" onclick="event.stopPropagation();">
-          <button type="button" onclick="abrirFormConvocatoria(${act.id})" style="flex:1; background:#2b6cb0; padding:7px; font-size:0.85rem;">✏️ Editar</button>
-          ${!completada ? `<button type="button" onclick="completarConvocatoria(${act.id})" style="flex:1; background:#d97706; padding:7px; font-size:0.85rem;">✅ Completar</button>` : ''}
-          <button type="button" onclick="eliminarConvocatoria(${act.id})" style="flex:1; background:#c53030; padding:7px; font-size:0.85rem;">🗑️ Eliminar</button>
+          <button type="button" onclick="abrirFormConvocatoria(${act.id})" style="flex:1; background:#2b6cb0; padding:7px; font-size:0.85rem;">Editar</button>
+          ${!completada ? `<button type="button" onclick="completarConvocatoria(${act.id})" style="flex:1; background:#d97706; padding:7px; font-size:0.85rem;">Completar</button>` : ''}
+          <button type="button" onclick="eliminarConvocatoria(${act.id})" style="flex:1; background:#c53030; padding:7px; font-size:0.85rem;">Eliminar</button>
         </div>
       ` : "";
 
@@ -137,7 +137,7 @@ window.abrirFormConvocatoria = function (idEditar = null) {
   if (idEditar) {
     const act = window.listaConvocatoriasCache.find(a => Number(a.id) === Number(idEditar));
     if (act) {
-      tituloModal.textContent = "✏️ Editar Convocatoria";
+      tituloModal.textContent = "Editar Convocatoria";
       document.getElementById("conv-id").value = act.id;
       document.getElementById("conv-titulo").value = act.titulo;
       document.getElementById("conv-descripcion").value = act.descripcion;
