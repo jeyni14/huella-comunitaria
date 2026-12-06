@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huella Comunitaria - Inicio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Notificación flotante cuando se inscribe -->
+  <div id="notificacion" class="notificacion oculto">
+    <span id="notificacion-texto"></span>
+  </div>
+
+  <header>
+    <h1>🌱 Huella Comunitaria</h1>
+    <p>Pequeñas acciones, grandes cambios para nuestra comunidad.</p>
+  </header>
+
+  <nav>
+    <a href="#" class="nav-link activo" onclick="mostrarApartado('inicio', this); return false;">Inicio</a>
+    <a href="#" class="nav-link" onclick="mostrarApartado('galeria', this); return false;">Fotos</a>
+    <a href="#" class="nav-link" onclick="mostrarApartado('actividades', this); return false;">Convocatorias</a>
+    <a href="#" class="nav-link" onclick="mostrarApartado('brigadas', this); return false;">Brigadas</a>
+    <a href="#" class="nav-link" onclick="mostrarApartado('maestros', this); return false;">Maestros y Calendario</a>
+    <span id="nav-usuario">
+      <a href="login.html">Iniciar Sesión</a>
+      <a href="registro.html" class="btn-nav-login">Registrarse / Alta</a>
+    </span>
+  </nav>
+
+  <main>
+    <!-- APARTADO 1: INICIO (Diseño amplio y completo) -->
+    <section class="apartado bienvenida" id="inicio">
+      
+      <!-- Bloque Hero en 2 Columnas -->
+      <div class="hero-grid">
+        <div class="hero-texto">
+          <span class="insignia-superior">🌎 Proyecto Ecológico • CBTa No. 197</span>
+          <h2>¡Bienvenido a Huella Comunitaria!</h2>
+          <p class="texto-intro">
+            Súmate a las jornadas de reforestación, limpieza y educación ambiental dentro de nuestro plantel en <strong>Providencia</strong> y en espacios emblemáticos de <strong>Ciudad Obregón, Sonora</strong>. Cada acción cuenta para transformar nuestro entorno.
+          </p>
+          <div class="accesos-rapidos">
+            <button class="btn-enlace" onclick="irA('actividades')">📢 Ver Convocatorias</button>
+            <button class="btn-enlace btn-azul" onclick="irA('brigadas')">🛡️ Unirme a Brigada</button>
+          </div>
+        </div>
+
+        <div class="hero-imagen">
+          <div class="marco-decorativo flotar">
+            <div class="marco-interno">
+              <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=800" alt="Voluntarios en la naturaleza" class="imagen-bienvenida">
+              <span class="sello-marco">🌿 CBTa No. 197 • Providencia, Cd. Obregón</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra de Impacto (Contadores) -->
+      <div class="barra-impacto">
+        <div class="dato-impacto">
+          <span class="numero-impacto">🌳 +350</span>
+          <span class="etiqueta-impacto">Árboles Regionales Plantados</span>
+        </div>
+        <div class="dato-impacto">
+          <span class="numero-impacto">👥 +120</span>
+          <span class="etiqueta-impacto">Alumnos Voluntarios Activos</span>
+        </div>
+        <div class="dato-impacto">
+          <span class="numero-impacto">🛡️ 3</span>
+          <span class="etiqueta-impacto">Brigadas Permanentes</span>
+        </div>
+        <div class="dato-impacto">
+          <span class="numero-impacto">📍 2 Zonas</span>
+          <span class="etiqueta-impacto">CBTa 197 y Cd. Obregón</span>
+        </div>
+      </div>
+
+      <!-- Mini galería decorativa con marcos -->
+      <h3 class="titulo-seccion-inicio">Explora Nuestras Áreas de Acción</h3>
+      <div class="galeria-marcos-inicio">
+        <div class="mini-marco" onclick="irA('actividades')">
+          <img src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?q=80&w=400" alt="Reforestación">
+          <span>🌱 Reforestación</span>
+          <p class="desc-mini">Plantación en plantel y áreas verdes.</p>
+        </div>
+        <div class="mini-marco" onclick="irA('brigadas')">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=400" alt="Brigadas">
+          <span>🛡️ Brigadas Activas</span>
+          <p class="desc-mini">Equipos fijos de riego, huerto y talleres.</p>
+        </div>
+        <div class="mini-marco" onclick="irA('galeria')">
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=400" alt="Galería">
+          <span>📸 Galería de Fotos</span>
+          <p class="desc-mini">Evidencia de nuestras jornadas.</p>
+        </div>
+        <div class="mini-marco" onclick="irA('maestros')">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80&w=400" alt="Calendario">
+          <span>📅 Calendario Escolar</span>
+          <p class="desc-mini">Fechas y maestros asesores.</p>
+        </div>
+      </div>
+
+      <!-- Tarjetas Informativas Inferiores -->
+      <div class="info-extra-inicio">
+        <div class="caja-info-inicio">
+          <h4>🎯 ¿Cómo participar?</h4>
+          <p>1. Regístrate con tu correo escolar.<br>
+          2. Elige una convocatoria o brigada.<br>
+          3. Asiste con ropa cómoda y libera horas de servicio comunitario.</p>
+        </div>
+        <div class="caja-info-inicio borde-naranja">
+          <h4>🔥 Próxima Jornada Destacada</h4>
+          <p><strong>Reforestación Áreas Verdes CBTa 197</strong><br>
+          📅 10 de Diciembre, 2026 • 8:00 AM<br>
+          📍 Plantel CBTa No. 197 (Providencia)</p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- APARTADO 2: FOTOS EN MOVIMIENTO -->
+    <section id="galeria" class="apartado seccion-carrusel oculto">
+      <h2>📸 Nuestras Acciones en Movimiento</h2>
+      <p class="subtitulo-seccion">Galería de jornadas realizadas por alumnos y maestros del CBTa No. 197.</p>
+      <div class="marquee-contenedor">
+        <div class="marquee-pista">
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=400" alt="Voluntariado 1" class="foto-movil">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?q=80&w=400" alt="Voluntariado 2" class="foto-movil">
+          <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?q=80&w=400" alt="Voluntariado 3" class="foto-movil">
+          <img src="https://images.unsplash.com/photo-1526976668912-1a811878dd37?q=80&w=400" alt="Voluntariado 4" class="foto-movil">
+          <!-- Duplicadas para movimiento continuo -->
+          <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=400" alt="Voluntariado 1" class="foto-movil">
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?q=80&w=400" alt="Voluntariado 2" class="foto-movil">
+          <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?q=80&w=400" alt="Voluntariado 3" class="foto-movil">
+          <img src="https://images.unsplash.com/photo-1526976668912-1a811878dd37?q=80&w=400" alt="Voluntariado 4" class="foto-movil">
+        </div>
+      </div>
+    </section>
+
+    <!-- APARTADO 3: CONVOCATORIAS (CBTa 197 y Cd. Obregón) -->
+    <section id="actividades" class="apartado seccion-carrusel oculto">
+      <h2>📢 Próximas Convocatorias (CBTa 197 y Cd. Obregón)</h2>
+      <p class="subtitulo-seccion">Haz clic en cualquier convocatoria en movimiento para ver sus detalles e inscribirte.</p>
+      <div class="marquee-contenedor">
+        <div class="marquee-pista pista-lenta">
+          <!-- Convocatoria 1: Plantel CBTa 197 -->
+          <article class="tarjeta interactiva" onclick="abrirModal('Reforestación Áreas Verdes CBTa 197', 'convocatoria', 'https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?q=80&w=400', 'Plantaremos 150 árboles regionales (mezquite, palo verde y neem) alrededor de las canchas y perímetro del plantel. Se proporcionará pala, guantes y agua.', '10 de Diciembre, 2026 - 8:00 AM', 'Plantel CBTa No. 197 (Providencia)', '25 voluntarios')">
+            <img src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?q=80&w=400" alt="Reforestación CBTa 197" class="imagen-tarjeta">
+            <h3>Reforestación CBTa 197</h3>
+            <p>Plantación de árboles nativos en las áreas verdes del plantel.</p>
+            <span class="etiqueta-clic">📍 CBTa 197 • Clic para info</span>
+          </article>
+
+          <!-- Convocatoria 2: Laguna del Náinari -->
+          <article class="tarjeta interactiva" onclick="abrirModal('Jornada de Limpieza Laguna del Náinari', 'convocatoria', 'https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?q=80&w=400', 'Limpieza de andadores, recolección de residuos plásticos y mantenimiento de jardineras en nuestro pulmón principal de Ciudad Obregón.', '14 de Diciembre, 2026 - 7:30 AM', 'Laguna del Náinari, Cd. Obregón', '20 voluntarios')">
+            <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?q=80&w=400" alt="Limpieza Laguna del Náinari" class="imagen-tarjeta">
+            <h3>Limpieza Laguna del Náinari</h3>
+            <p>Cuidado y recolección de residuos en el andador de la laguna.</p>
+            <span class="etiqueta-clic">📍 Cd. Obregón • Clic para info</span>
+          </article>
+
+          <!-- Convocatoria 3: Parque Infantil Ostimuri -->
+          <article class="tarjeta interactiva" onclick="abrirModal('Rehabilitación Parque Ostimuri', 'convocatoria', 'https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=400', 'Pintura de bancas, poda ligera y limpieza de áreas recreativas para las familias de nuestra comunidad.', '18 de Diciembre, 2026 - 8:30 AM', 'Parque Infantil Ostimuri, Cd. Obregón', '20 voluntarios')">
+            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=400" alt="Rehabilitación Parque Ostimuri" class="imagen-tarjeta">
+            <h3>Rehabilitación Parque Ostimuri</h3>
+            <p>Pintura de bancas, poda ligera y limpieza de áreas verdes.</p>
+            <span class="etiqueta-clic">📍 Cd. Obregón • Clic para info</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APARTADO 4: BRIGADAS -->
+    <section id="brigadas" class="apartado oculto">
+      <h2>🛡️ Brigadas Permanentes</h2>
+      <p class="subtitulo-seccion">Únete a un equipo fijo de trabajo dentro de la escuela o la comunidad.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 20px;">
+        <article class="tarjeta interactiva" style="width: 100%; margin: 0;" onclick="abrirModal('Brigada de Riego y Cuidado', 'brigada', 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=400', 'Encargados del riego semanal y mantenimiento de los árboles plantados en el CBTa No. 197.', 'Lunes y Miércoles - Receso / Tarde', 'Plantel CBTa No. 197', 'Cupo abierto')">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?q=80&w=400" alt="Brigada Riego" class="imagen-tarjeta">
+          <h3>Brigada de Riego</h3>
+          <p>Mantenimiento semanal de áreas verdes en el plantel.</p>
+          <span class="etiqueta-clic">Clic para unirte</span>
+        </article>
+
+        <article class="tarjeta interactiva" style="width: 100%; margin: 0;" onclick="abrirModal('Brigada de Huerto Escolar', 'brigada', 'https://images.unsplash.com/photo-1592419044706-39796d40f98c?q=80&w=400', 'Cultivo de hortalizas orgánicas, composta y aprendizaje agrícola sustentable.', 'Martes y Jueves - 2:00 PM', 'Huerto CBTa No. 197', 'Cupo abierto')">
+          <img src="https://images.unsplash.com/photo-1592419044706-39796d40f98c?q=80&w=400" alt="Brigada Huerto" class="imagen-tarjeta">
+          <h3>Brigada de Huerto Escolar</h3>
+          <p>Siembra de hortalizas y elaboración de composta.</p>
+          <span class="etiqueta-clic">Clic para unirte</span>
+        </article>
+
+        <article class="tarjeta interactiva" style="width: 100%; margin: 0;" onclick="abrirModal('Brigada de Reciclaje y Talleres', 'brigada', 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=400', 'Acopio de PET, cartón y pláticas de educación ambiental en escuelas de Providencia.', 'Viernes - 10:00 AM', 'Plantel y Comunidad', 'Cupo abierto')">
+          <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=400" alt="Brigada Reciclaje" class="imagen-tarjeta">
+          <h3>Brigada de Reciclaje</h3>
+          <p>Separación de residuos y educación ambiental.</p>
+          <span class="etiqueta-clic">Clic para unirte</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- APARTADO 5: MAESTROS Y CALENDARIO -->
+    <section id="maestros" class="apartado seccion-maestros oculto">
+      <h2>👩‍🏫 Maestros Asesores y Calendario</h2>
+      <p class="subtitulo-seccion">Conoce a los docentes responsables y las próximas fechas programadas.</p>
+      <div id="lista-maestros" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-bottom: 25px;"></div>
+      <div id="tabla-calendario"></div>
+    </section>
+  </main>
+
+  <!-- MODAL DE DETALLES E INSCRIPCIÓN -->
+  <div id="modal-actividad" class="modal oculto">
+    <div class="modal-contenido">
+      <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
+      <img id="modal-imagen" src="" alt="Actividad" class="modal-img">
+      <h3 id="modal-titulo"></h3>
+      <p id="modal-descripcion"></p>
+      <ul class="modal-detalles">
+        <li><strong>📅 Fecha / Horario:</strong> <span id="modal-fecha"></span></li>
+        <li><strong>📍 Lugar:</strong> <span id="modal-lugar"></span></li>
+        <li><strong>👥 Cupo:</strong> <span id="modal-cupo"></span></li>
+      </ul>
+      <button id="btn-confirmar-inscripcion" class="btn-principal">✅ Confirmar Inscripción</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Huella Comunitaria • CBTa No. 197 (Providencia, Ciudad Obregón, Sonora)</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="inscripciones_db.js"></script>
+</body>
+</html>

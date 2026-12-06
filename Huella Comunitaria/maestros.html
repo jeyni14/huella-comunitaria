@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maestros y Calendario - Huella Comunitaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Notificación flotante -->
+    <div id="notificacion" class="notificacion oculto">
+        <span id="notificacion-texto"></span>
+    </div>
+
+    <header>
+        <h1>🌱 Huella Comunitaria</h1>
+        <p>Pequeñas acciones, grandes cambios para nuestra comunidad.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="fotos.html">Fotos</a>
+        <a href="convocatorias.html">Convocatorias</a>
+        <a href="brigadas.html">Brigadas</a>
+        <a href="maestros.html" class="activo">Maestros y Calendario</a>
+        <span id="nav-usuario">
+            <a href="login.html">Iniciar Sesión</a>
+            <a href="registro.html" class="btn-nav-login">Registrarse / Alta</a>
+        </span>
+    </nav>
+
+    <main>
+        <section class="apartado seccion-maestros">
+            <h2>👩‍🏫 Maestros Asesores y Calendario</h2>
+            <p class="subtitulo-seccion">Consulta los docentes responsables y programa próximas actividades comunitarias.</p>
+            
+            <div class="grid-maestros">
+                <div class="caja-blanca">
+                    <h3>Lista de Maestros</h3>
+                    <ul id="lista-maestros" class="lista-estilizada"></ul>
+                    <a href="registro.html" class="btn-secundario">+ Dar de alta nuevo maestro</a>
+                </div>
+
+                <div class="caja-blanca">
+                    <h3>📅 Calendario de Actividades</h3>
+                    <table class="tabla-calendario">
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Hora</th>
+                                <th>Actividad</th>
+                                <th>Maestro</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cuerpo-calendario"></tbody>
+                    </table>
+
+                    <form id="form-calendario" class="form-mini">
+                        <h4>Agregar fecha al calendario</h4>
+                        <input type="text" id="cal-actividad" placeholder="Nombre de la actividad" required>
+                        <input type="text" id="cal-maestro" placeholder="Nombre del maestro" required>
+                        <div class="fila-inputs">
+                            <input type="date" id="cal-fecha" required>
+                            <input type="time" id="cal-hora" required>
+                        </div>
+                        <button type="submit" class="btn-enlace">Agregar al Calendario</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <p class="footer-titulo">🌱 CBTa No. 197 | Proyecto Huella Comunitaria</p>
+            <p>Providencia, Cajeme • Ciudad Obregón, Sonora</p>
+            <p class="footer-lema">Cuidemos nuestro entorno, construyamos un futuro mejor.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

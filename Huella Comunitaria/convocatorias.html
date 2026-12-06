@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convocatorias - Huella Comunitaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Notificación flotante cuando se inscribe -->
+    <div id="notificacion" class="notificacion oculto">
+        <span id="notificacion-texto"></span>
+    </div>
+
+    <header>
+        <h1>🌱 Huella Comunitaria</h1>
+        <p>Pequeñas acciones, grandes cambios para nuestra comunidad.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="fotos.html">Fotos</a>
+        <a href="convocatorias.html" class="activo">Convocatorias</a>
+        <a href="brigadas.html">Brigadas</a>
+        <a href="maestros.html">Maestros y Calendario</a>
+        <span id="nav-usuario">
+            <a href="login.html">Iniciar Sesión</a>
+            <a href="registro.html" class="btn-nav-login">Registrarse / Alta</a>
+        </span>
+    </nav>
+
+    <main>
+        <section class="apartado seccion-carrusel">
+            <h2>📢 Próximas Convocatorias (CBTa 197 y Cd. Obregón)</h2>
+            <p class="subtitulo-seccion">Haz clic en cualquier convocatoria en movimiento para ver sus detalles e inscribirte.</p>
+            <div class="marquee-contenedor">
+                <div class="marquee-pista pista-lenta">
+                    <!-- Convocatoria 1: Plantel CBTa 197 -->
+                    <article class="tarjeta interactiva" onclick="abrirModal('Reforestación Áreas Verdes CBTa 197', 'convocatoria', 'https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?q=80&w=400', 'Plantaremos 150 árboles regionales (mezquite, palo verde y neem) alrededor de las canchas y perímetro del plantel. Se proporcionará pala, guantes y agua.', '10 de Diciembre, 2026 - 8:00 AM', 'Plantel CBTa No. 197 (Providencia)', '25 voluntarios')">
+                        <img src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?q=80&w=400" alt="Reforestación CBTa 197" class="imagen-tarjeta">
+                        <h3>Reforestación CBTa 197</h3>
+                        <p>Plantación de árboles nativos en las áreas verdes del plantel.</p>
+                        <span class="etiqueta-clic">📍 CBTa 197 • Clic para info</span>
+                    </article>
+
+                    <!-- Convocatoria 2: Laguna del Náinari -->
+                    <article class="tarjeta interactiva" onclick="abrirModal('Jornada de Limpieza Laguna del Náinari', 'convocatoria', 'https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?q=80&w=400', 'Limpieza de andadores, recolección de residuos plásticos y mantenimiento de jardineras en nuestro pulmón principal de Ciudad Obregón.', '14 de Diciembre, 2026 - 7:30 AM', 'Laguna del Náinari, Cd. Obregón', '20 voluntarios')">
+                        <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?q=80&w=400" alt="Limpieza Laguna del Náinari" class="imagen-tarjeta">
+                        <h3>Limpieza Laguna del Náinari</h3>
+                        <p>Cuidado y recolección de residuos en el andador de la laguna.</p>
+                        <span class="etiqueta-clic">📍 Cd. Obregón • Clic para info</span>
+                    </article>
+
+                    <!-- Convocatoria 3: Parque Infantil Ostimuri -->
+                    <article class="tarjeta interactiva" onclick="abrirModal('Rehabilitación Parque Ostimuri', 'convocatoria', 'https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=400', 'Pintura de bancas, poda ligera y limpieza de áreas familiares en los alrededores del Parque Infantil Ostimuri.', '18 de Diciembre, 2026 - 8:30 AM', 'Parque Ostimuri, Cd. Obregón', '15 voluntarios')">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=400" alt="Parque Ostimuri" class="imagen-tarjeta">
+                        <h3>Rehabilitación Parque Ostimuri</h3>
+                        <p>Mantenimiento de espacios recreativos y áreas verdes en Obregón.</p>
+                        <span class="etiqueta-clic">📍 Cd. Obregón • Clic para info</span>
+                    </article>
+
+                    <!-- Convocatoria 4: Acopio en CBTa 197 / Providencia -->
+                    <article class="tarjeta interactiva" onclick="abrirModal('Reciclatón Escolar y Comunitario', 'convocatoria', 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=400', 'Acopio y separación de PET, cartón y aluminio abierto a alumnos del CBTa 197 y vecinos de la comisaría de Providencia.', '21 de Diciembre, 2026 - 9:00 AM', 'Explanada CBTa 197 / Providencia', '15 voluntarios')">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=400" alt="Reciclatón CBTa 197" class="imagen-tarjeta">
+                        <h3>Reciclatón CBTa 197</h3>
+                        <p>Separación y acopio de reciclables para el plantel y Providencia.</p>
+                        <span class="etiqueta-clic">📍 CBTa 197 • Clic para info</span>
+                    </article>
+
+                    <!-- Duplicadas para mantener el movimiento continuo sin cortes -->
+                    <article class="tarjeta interactiva" onclick="abrirModal('Reforestación Áreas Verdes CBTa 197', 'convocatoria', 'https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?q=80&w=400', 'Plantaremos 150 árboles regionales (mezquite, palo verde y neem) alrededor de las canchas y perímetro del plantel. Se proporcionará pala, guantes y agua.', '10 de Diciembre, 2026 - 8:00 AM', 'Plantel CBTa No. 197 (Providencia)', '25 voluntarios')">
+                        <img src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?q=80&w=400" alt="Reforestación CBTa 197" class="imagen-tarjeta">
+                        <h3>Reforestación CBTa 197</h3>
+                        <p>Plantación de árboles nativos en las áreas verdes del plantel.</p>
+                        <span class="etiqueta-clic">📍 CBTa 197 • Clic para info</span>
+                    </article>
+
+                    <article class="tarjeta interactiva" onclick="abrirModal('Jornada de Limpieza Laguna del Náinari', 'convocatoria', 'https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?q=80&w=400', 'Limpieza de andadores, recolección de residuos plásticos y mantenimiento de jardineras en nuestro pulmón principal de Ciudad Obregón.', '14 de Diciembre, 2026 - 7:30 AM', 'Laguna del Náinari, Cd. Obregón', '20 voluntarios')">
+                        <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?q=80&w=400" alt="Limpieza Laguna del Náinari" class="imagen-tarjeta">
+                        <h3>Limpieza Laguna del Náinari</h3>
+                        <p>Cuidado y recolección de residuos en el andador de la laguna.</p>
+                        <span class="etiqueta-clic">📍 Cd. Obregón • Clic para info</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Ventana Emergente (Modal) de Información -->
+    <div id="modal-info" class="modal oculto">
+        <div class="modal-contenido">
+            <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
+            <img id="modal-img" src="" alt="Imagen actividad" class="modal-imagen">
+            <span id="modal-badge" class="badge">Convocatoria</span>
+            <h2 id="modal-titulo">Título</h2>
+            <p id="modal-desc"></p>
+            <div class="modal-detalles">
+                <p><strong>📅 Fecha:</strong> <span id="modal-fecha"></span></p>
+                <p><strong>📍 Lugar:</strong> <span id="modal-lugar"></span></p>
+                <p><strong>👥 Cupos:</strong> <span id="modal-cupos"></span></p>
+            </div>
+            <button id="btn-confirmar-inscripcion" class="btn-enlace btn-grande">✅ Inscribirme ahora</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-contenido">
+            <p class="footer-titulo">🌱 CBTa No. 197 | Proyecto Huella Comunitaria</p>
+            <p>Providencia, Cajeme • Ciudad Obregón, Sonora</p>
+            <p class="footer-lema">Cuidemos nuestro entorno, construyamos un futuro mejor.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

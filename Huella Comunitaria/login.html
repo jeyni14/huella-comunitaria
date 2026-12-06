@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Huella Comunitaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Huella Comunitaria</h1>
+        <p>Bienvenido de nuevo</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="login.html" class="activo">Iniciar Sesión</a>
+        <a href="registro.html">Registrarse</a>
+    </nav>
+
+    <main class="contenedor-form">
+        <section class="form-card">
+            <h2>🔑 Iniciar Sesión</h2>
+
+            <form id="form-login">
+                <label for="login-correo">Correo electrónico:</label>
+                <input type="email" id="login-correo" placeholder="correo@ejemplo.com" required>
+
+                <label for="login-password">Contraseña:</label>
+                <input type="password" id="login-password" placeholder="Tu contraseña" required>
+
+                <button type="submit">Entrar</button>
+            </form>
+
+            <p id="mensaje-login" class="mensaje-estado" role="status"></p>
+
+            <div class="enlace-footer">
+                ¿No tienes una cuenta aún? <a href="registro.html">Date de alta aquí</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <p class="footer-titulo">🌱 CBTa No. 197 | Proyecto Huella Comunitaria</p>
+            <p>Providencia, Cajeme • Ciudad Obregón, Sonora</p>
+            <p class="footer-lema">Cuidemos nuestro entorno, construyamos un futuro mejor.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

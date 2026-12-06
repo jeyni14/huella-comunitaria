@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro / Alta - Huella Comunitaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Huella Comunitaria</h1>
+        <p>Alta de voluntarios y maestros asesores</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="login.html">Iniciar Sesión</a>
+        <a href="registro.html" class="activo">Registrarse</a>
+    </nav>
+
+    <main class="contenedor-form">
+        <section class="form-card">
+            <h2>📝 Darse de Alta</h2>
+
+            <form id="form-registro">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" placeholder="Ej. Ana López" required>
+
+                <label for="reg-correo">Correo electrónico:</label>
+                <input type="email" id="reg-correo" placeholder="correo@ejemplo.com" required>
+
+                <label for="reg-rol">Tipo de usuario:</label>
+                <select id="reg-rol" onchange="toggleEspecialidad()">
+                    <option value="alumno">Alumno / Voluntario</option>
+                    <option value="maestro">Maestro Asesor</option>
+                </select>
+
+                <div id="campo-especialidad" class="oculto">
+                    <label for="reg-especialidad">Materia o Área (Maestros):</label>
+                    <input type="text" id="reg-especialidad" placeholder="Ej. Ecología, Biología...">
+                </div>
+
+                <label for="reg-password">Contraseña:</label>
+                <input type="password" id="reg-password" placeholder="Crea una contraseña" required>
+
+                <button type="submit">Registrarme y Entrar</button>
+            </form>
+
+            <p id="mensaje-registro" class="mensaje-estado" role="status"></p>
+
+            <div class="enlace-footer">
+                ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <p class="footer-titulo">🌱 CBTa No. 197 | Proyecto Huella Comunitaria</p>
+            <p>Providencia, Cajeme • Ciudad Obregón, Sonora</p>
+            <p class="footer-lema">Cuidemos nuestro entorno, construyamos un futuro mejor.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
