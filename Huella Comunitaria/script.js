@@ -19,6 +19,7 @@ window.abrirModal = function (titulo, tipo, imagen, descripcion, fecha, lugar, c
   window.tipoActual = tipo;
   window.actividadIdActual = idActividad;
 
+  // Soporta tanto el modal de index.html (#modal-actividad) como el de convocatorias.html (#modal-info)
   const modal = document.getElementById("modal-actividad") || document.getElementById("modal-info");
   if (!modal) return;
 
@@ -208,7 +209,7 @@ document.addEventListener("DOMContentLoaded", function () {
     `;
   }
 
-  // Cargar convocatorias desde MySQL si existe el contenedor
+  // Cargar convocatorias
   window.cargarConvocatorias();
 
   // Guardar formulario de Crear / Editar Convocatoria
