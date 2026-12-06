@@ -6,12 +6,12 @@ $datos = json_decode(file_get_contents("php://input"), true);
 $correo   = trim($datos["correo"] ?? "");
 $password = $datos["password"] ?? "";
 
-$stmt = $pdo->prepare("SELECT id_usuario, nombre, correo, password_hash, rol, especialidad FROM usuarios WHERE correo = ?");
+$stmt = $pdo->prepare("SELECT id, nombre, correo, password, rol FROM usuarios WHERE correo = ?");
 $stmt->execute([$correo]);
 $usuario = $stmt->fetch();
 
-if ($usuario && password_verify($password, $usuario["password_hash"])) {
-    unset($usuario["password_hash"]);
+if ($usuario && password_verify($password, $usuario["password"])) {
+    unset($usuario["password"]);
     echo json_encode([
         "exito" => true,
         "mensaje" => "¡Bienvenido de nuevo, {$usuario['nombre']}! Redirigiendo...",
@@ -23,4 +23,5 @@ if ($usuario && password_verify($password, $usuario["password_hash"])) {
         "exito" => false,
         "mensaje" => "Correo o contraseña incorrectos, o aún no te has dado de alta."
     ]);
+}
 }
