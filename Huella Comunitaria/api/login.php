@@ -24,4 +24,3 @@ if ($usuario && password_verify($password, $usuario["password"])) {
         "mensaje" => "Correo o contraseña incorrectos, o aún no te has dado de alta."
     ]);
 }
-}
