@@ -11,6 +11,7 @@
 </head>
 <body>
 
+    <!-- Notificación flotante cuando se inscribe -->
     <div id="notificacion" class="notificacion oculto">
         <span id="notificacion-texto"></span>
     </div>
@@ -34,12 +35,13 @@
 
     <main>
         <section class="apartado seccion-carrusel">
-            <h2> Próximas Convocatorias (CBTa 197 y Cd. Obregón)</h2>
+            <h2>📢 Próximas Convocatorias (CBTa 197 y Cd. Obregón)</h2>
             <p class="subtitulo-seccion">Haz clic en cualquier convocatoria para ver sus detalles e inscribirte.</p>
 
+            <!-- Barra exclusiva para Maestros -->
             <div id="panel-maestro-convocatorias" class="oculto" style="text-align: center; margin-bottom: 20px;">
                 <button class="btn-enlace" style="max-width: 280px; margin: 0 auto;" onclick="abrirFormConvocatoria()">
-                     Nueva Convocatoria
+                    ➕ Nueva Convocatoria
                 </button>
             </div>
 
@@ -49,6 +51,7 @@
         </section>
     </main>
 
+    <!-- Ventana Emergente de Información -->
     <div id="modal-info" class="modal oculto">
         <div class="modal-contenido">
             <span class="cerrar-modal" onclick="cerrarModal()">&times;</span>
@@ -57,18 +60,19 @@
             <h2 id="modal-titulo">Título</h2>
             <p id="modal-desc"></p>
             <div class="modal-detalles">
-                <p><strong> Fecha:</strong> <span id="modal-fecha"></span></p>
-                <p><strong> Lugar:</strong> <span id="modal-lugar"></span></p>
-                <p><strong> Cupos:</strong> <span id="modal-cupos"></span></p>
+                <p><strong>📅 Fecha:</strong> <span id="modal-fecha"></span></p>
+                <p><strong>📍 Lugar:</strong> <span id="modal-lugar"></span></p>
+                <p><strong>👥 Cupos:</strong> <span id="modal-cupos"></span></p>
             </div>
-            <button id="btn-confirmar-inscripcion" class="btn-enlace btn-grande">Inscribirme ahora</button>
+            <button id="btn-confirmar-inscripcion" class="btn-enlace btn-grande">✅ Inscribirme ahora</button>
         </div>
     </div>
 
+    <!-- FORMULARIO DE CONVOCATORIA (SOLO MAESTROS) -->
     <div id="modal-form-convocatoria" class="modal oculto">
         <div class="modal-contenido" style="max-width: 520px; max-height: 90vh; overflow-y: auto;">
             <span class="cerrar-modal" onclick="cerrarFormConvocatoria()">&times;</span>
-            <h3 id="titulo-form-convocatoria" style="color: #276749; margin-top: 0;"> Nueva Convocatoria</h3>
+            <h3 id="titulo-form-convocatoria" style="color: #276749; margin-top: 0;">➕ Nueva Convocatoria</h3>
             <form id="form-convocatoria">
                 <input type="hidden" id="conv-id">
 
@@ -86,13 +90,6 @@
 
                 <label for="conv-cupo">Cupo máximo de voluntarios:</label>
                 <input type="number" id="conv-cupo" min="1" placeholder="Ej. 25" required>
-
-                <label for="conv-imagen">Imagen de la convocatoria (opcional):</label>
-                <input type="file" id="conv-imagen" accept="image/png, image/jpeg, image/webp" onchange="previsualizarImagenConvocatoria(event)" style="width:100%; padding:10px; margin:8px 0 16px; border:1px solid #b8c9b8; border-radius:6px; background:#fff;">
-
-                <div id="contenedor-preview-imagen" class="oculto" style="margin-bottom: 16px; text-align: center;">
-                    <img id="preview-conv-imagen" src="" alt="Vista previa" style="max-width: 100%; max-height: 160px; border-radius: 6px; object-fit: cover; border: 1px solid #b8c9b8;">
-                </div>
 
                 <button type="submit" id="btn-guardar-convocatoria" class="btn-principal">Guardar Convocatoria</button>
             </form>
